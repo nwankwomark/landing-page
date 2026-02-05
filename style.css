@@ -124,7 +124,8 @@ h1 span {
 }
 /* next page */
 .buildsection {
- padding-top: 80px 136px;
+  padding-top: 80px;
+  padding-left: 136px;
 }
 
 .build {
@@ -136,10 +137,15 @@ h1 span {
 }
 
 .bigpic {
+  border: 1px solid black;
   display: flex;
-  width: 1340px;
-  height: 432px;
-  gap: 40px;
+  margin: 80px;
+  gap: 10px;
+}
+
+.bigpic div img {
+  width: 100%;
+  height: auto;
 }
 
 .first .second .third .fourth {
@@ -174,4 +180,23 @@ button {
 
 .arrow-btn-container .arrow-btn:nth-child(2) img {
   transform: rotate(180deg);
+}
+
+
+.img-third-sec{
+  display: flex;
+  border: 1px solid;
+}
+
+.Build h2{
+  font-family: Playfair Display;
+font-weight: 800;
+font-size: 48px;
+/* line-height: 124%;
+letter-spacing: -2%; */
+}
+
+.shield{
+  display: flex;
+  justify-content: space-between;
 }
